@@ -1,1 +1,1 @@
-* [Development environment setup]
+* [[Development environment setup|Development environment setup]]
