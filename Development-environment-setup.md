@@ -4,13 +4,15 @@ Getting your computer ready for the code:
    1. Download the following items:
       * https://julialang.org/downloads/           (The Julia language)
       * https://cran.r-project.org/mirrors.html    (The R language)
-      * https://atom.io/   (https://junolab.org/   (This is an extension of Atom)) (This is just the IED I am using, 
+      * https://atom.io/   (https://junolab.org/   (This is an extension of Atom)) (This is just the IDE I am using, 
         others should work fine)
    2. Next up is adding the necessary packages to julia
       * Julia has a built in package mode, once you open a session of Julia simply type "]" to enter this mode
       * one at a time, type "add " followed by the packages name
       * The currently used packages are: RCall, ineq, Gadf, LightGraphs, GraphPlot, Compose, ColorSchemes, Colors, Random, 
         Cairo, Fontconfig, DataFrames
+   3. If you're having problems with RCall make sure R is in your "PATH" environment variable. Follow the instructions on 
+      this website for help: http://yizhexu.com/2017/02/r-path/
 
 Getting with the team:
    1. Download the following items:
