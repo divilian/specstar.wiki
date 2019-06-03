@@ -9,11 +9,9 @@ Getting your computer ready for the code:
    2. Next up is adding the necessary packages to julia
       * Julia has a built in package mode, once you open a session of Julia simply type "]" to enter this mode
       * one at a time, type "add " followed by the packages name
-      * The currently used packages are: RCall, ineq, Gadf, LightGraphs, GraphPlot, Compose, ColorSchemes, Colors, Random, 
-        Cairo, Fontconfig, DataFrames
-   3. If you're having problems with RCall make sure R is in your "PATH" environment variable. Follow the instructions on 
-      this website for help: http://yizhexu.com/2017/02/r-path/
-
+      * The currently used packages are: RCall, ineq (install this one in R, not Julia), Gadfly, LightGraphs, GraphPlot, 
+        Compose, ColorSchemes, Colors, Random, Cairo, Fontconfig, DataFrames
+  
 Getting with the team:
    1. Download the following items:
       * https://www.atlassian.com/git/tutorials/install-git#windows (installing git, this will allow you to push/pull/etc)
@@ -21,8 +19,13 @@ Getting with the team:
    3. To get up to date on the current findings ask someone for access to the PubPub
    4. Download Zoom for future video calls.
 
+Troubleshooting:
+   1. If you're having problems with RCall make sure R is in your "PATH" environment variable. Follow the instructions 
+      on this website for help: http://yizhexu.com/2017/02/r-path/
+   2. Make sure everything is running in Administrator mode
+   3. Make sure the "ineq" package is installed in R, not Julia
 
-If there are any problems, or you have any questions, feel free to ask anyone in the group. We're all happy to help!
+If there are any other problems, or you have any questions, feel free to ask anyone in the group. We're all happy to help!
         
 
 
