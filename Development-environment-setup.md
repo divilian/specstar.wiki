@@ -10,7 +10,7 @@ Getting your computer ready for the code:
       * Julia has a built in package mode, once you open a session of Julia simply type "]" to enter this mode
       * one at a time, type "add " followed by the packages name
       * The currently used packages are: RCall, ineq (install this one in R, not Julia), Gadfly, LightGraphs, GraphPlot, 
-        Compose, ColorSchemes, Colors, Random, Cairo, Fontconfig, DataFrames
+        Compose, ColorSchemes, Colors, Random, Cairo, Fontconfig, DataFrames, Distributions
   
 Getting with the team:
    1. Download the following items:
