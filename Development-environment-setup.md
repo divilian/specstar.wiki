@@ -1,4 +1,4 @@
-    This is a basic guide on getting new SpecStar contributes ready to complete their tasks. This guide will be broken into two parts. The first part will get your computer ready to compute/add to code (downloading julia, R, etc). The second part will get you ready to get involved in our project. This guide is designed for Windows users, but I can't imagine other operating systems will be too different.
+This is a basic guide on getting new SpecStar contributes ready to complete their tasks. This guide will be broken into two parts. The first part will get your computer ready to compute/add to code (downloading julia, R, etc). The second part will get you ready to get involved in our project. This guide is designed for Windows users, but I can't imagine other operating systems will be too different.
 
 Getting your computer ready for the code:
    1. Download the following items:
