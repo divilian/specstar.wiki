@@ -6,10 +6,12 @@ Getting your computer ready for the code:
       * https://cran.r-project.org/mirrors.html    (The R language)
       * https://atom.io/   (https://junolab.org/   (This is an extension of Atom)) (This is just the IDE I am using, 
         others should work fine)
-   2. Next up is adding the necessary packages to julia
+   2. Install all necessary R packages; currently we only use `ineq`.
+        * To install an R package, start R *in administrator mode*, type `install.packages("packageName")`, choose a mirror near you, and accept all the prompts.)
+   3. Next up is adding the necessary packages to julia
       * Julia has a built in package mode, once you open a session of Julia simply type "]" to enter this mode
       * one at a time, type "add " followed by the packages name
-      * The currently used packages are: RCall, ineq (install this one in R, not Julia), Gadfly, LightGraphs, GraphPlot, 
+      * The currently used Julia packages are: RCall, Gadfly, LightGraphs, GraphPlot, 
         Compose, ColorSchemes, Colors, Random, Cairo, Fontconfig, DataFrames, Distributions
   
 Getting with the team:
