@@ -6,7 +6,7 @@ Getting your computer ready for the code:
       * https://cran.r-project.org/mirrors.html    (The R language)
       * https://atom.io/   (https://junolab.org/   (This is an extension of Atom)) (This is just the IDE I am using, 
         others should work fine)
-   2. Install all necessary R packages; currently we only use `ineq`.
+   2. Install all necessary R packages; currently we only use `DescTools`.
         * To install an R package, start R *in administrator mode*, type `install.packages("packageName")`, choose a mirror near you, and accept all the prompts.)
    3. Next up is adding the necessary packages to julia
       * Julia has a built in package mode, once you open a session of Julia simply type "]" to enter this mode
